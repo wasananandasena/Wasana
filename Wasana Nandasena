@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasana Nandasena | PR Specialist & Strategist</title>
+    <style>
+        :root {
+            --maroon: #800000;
+            --gold: #D4AF37;
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--maroon) 0%, #4a0000 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        .hero-title { font-size: 3rem; margin: 0; letter-spacing: 2px; }
+        .hero-sub { font-size: 1.2rem; color: var(--gold); margin-bottom: 30px; }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        nav a { text-decoration: none; color: var(--maroon); font-weight: bold; }
+
+        /* Sections */
+        .container { max-width: 1000px; margin: auto; padding: 60px 20px; }
+        h2 { border-left: 5px solid var(--gold); padding-left: 15px; color: var(--maroon); }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--gold);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--maroon);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+
+        /* Button */
+        .btn {
+            background: var(--gold);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #b8962d; }
+
+        footer { background: var(--dark); color: white; text-align: center; padding: 40px; margin-top: 40px; }
+
+        @media (max-width: 600px) { .hero-title { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hero-title">Wasana Nandasena</h1>
+        <p class="hero-sub">PR Specialist | Marketing Strategist | Creative Designer</p>
+        <a href="#contact" class="btn">Let’s Work Together</a>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container" id="about">
+        <h2>Strategic Thinking Meets Creative Execution</h2>
+        <p>A Second Class Upper graduate in Public Relations and Media Management from the University of Kelaniya. I specialize in high-impact communication strategies, backed by an A-grade dissertation on the evolution of Press Releases in the digital age.</p>
+        <div class="grid">
+            <div>
+                <strong>🏆 Awards:</strong> Prime Minister’s Award (SLGGA)<br>
+                <strong>🌍 Languages:</strong> English, Japanese, Korean
+            </div>
+            <div>
+                <strong>🎓 Education:</strong> BA (Hons) University of Kelaniya
+            </div>
+        </div>
+    </div>
+
+    <div style="background: #ececec;">
+        <div class="container" id="experience">
+            <h2>Marketing & Strategic PR</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="badge">PR & Media</span>
+                    <h3>Innovative Media PR</h3>
+                    <p>Led media coordination and press coverage for major corporate clients, increasing brand visibility through targeted releases.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">Digital Strategy</span>
+                    <h3>Digital Growth</h3>
+                    <p>Managed social media for Beyond Love, 5D Concept Global, and E Mobile with high-engagement content.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="portfolio">
+        <h2>Branding & Visual Design</h2>
+        <p>Expertise in Adobe Suite and Canva to create unique visual identities.</p>
+        <div class="grid">
+            <div class="card"><strong>Logos:</strong> Paris Cake, Sahi’s Creations, Easy Truck Movers</div>
+            <div class="card"><strong>Campaigns:</strong> TECO Air Conditioners, Redmi 5G, HAY BRO promo</div>
+        </div>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>Let’s Build Your Brand Together</h2>
+        <p>📍 Ratnapura, Sri Lanka</p>
+        <p>📧 wasananandasena20@gmail.com</p>
+        <p>📞 071 751 5365</p>
+        <br>
+        <a href="mailto:wasananandasena20@gmail.com" class="btn">Email Me Directly</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Wasana Nandasena. All Rights Reserved.</p>
+    </footer>
+
+</body>     
+</html>
